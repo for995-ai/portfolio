@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:19:06.359Z",
+  "generatedAt": "2026-12-09T16:33:55.284Z",
   "profile": {
     "login": "for995-ai",
     "name": null,
@@ -14,42 +14,42 @@
     {
       "language": "TypeScript",
       "bytes": 1041648,
-      "percentage": 61.906975030339915
+      "percentage": 55.465135411014664
     },
     {
       "language": "HTML",
-      "bytes": 345967,
-      "percentage": 20.56142807389983
+      "bytes": 370789,
+      "percentage": 19.743581415137086
     },
     {
       "language": "CSS",
-      "bytes": 143325,
-      "percentage": 8.518057151958693
+      "bytes": 257207,
+      "percentage": 13.69562566592635
     },
     {
       "language": "JavaScript",
-      "bytes": 99905,
-      "percentage": 5.93753008732903
+      "bytes": 156622,
+      "percentage": 8.339727468726421
     },
     {
       "language": "PHP",
       "bytes": 44208,
-      "percentage": 2.627359292334135
+      "percentage": 2.3539647810490076
     },
     {
       "language": "Hack",
       "bytes": 5265,
-      "percentage": 0.31290822190868667
+      "percentage": 0.2803480042576688
     },
     {
       "language": "Python",
       "bytes": 2284,
-      "percentage": 0.1357421422297133
+      "percentage": 0.12161725388879689
     }
   ],
   "contributions": {
-    "total": 137,
-    "currentStreak": 0,
+    "total": 142,
+    "currentStreak": 1,
     "longestStreak": 3,
     "weeks": [
       {
@@ -2096,12 +2096,27 @@
             "date": "2026-12-08",
             "count": 0,
             "level": 0
+          },
+          {
+            "date": "2026-12-09",
+            "count": 5,
+            "level": 2
           }
         ]
       }
     ]
   },
   "repos": [
+    {
+      "id": 1461441039,
+      "name": "popisle-demo",
+      "description": "翻頁島 PopIsle — 把教材變成立體書島嶼的學習平台 DEMO",
+      "htmlUrl": "https://github.com/for995-ai/popisle-demo",
+      "language": "CSS",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-09T12:28:38Z"
+    },
     {
       "id": 1484839829,
       "name": "xiaying-fireworks",
@@ -2111,16 +2126,6 @@
       "stars": 0,
       "forks": 0,
       "updatedAt": "2026-12-05T15:48:34Z"
-    },
-    {
-      "id": 1461441039,
-      "name": "popisle-demo",
-      "description": "翻頁島 PopIsle — 把教材變成立體書島嶼的學習平台 DEMO",
-      "htmlUrl": "https://github.com/for995-ai/popisle-demo",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2026-12-02T19:33:01Z"
     },
     {
       "id": 1310593962,
