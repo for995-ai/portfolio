@@ -246,6 +246,7 @@ export const RESEARCH: readonly Research[] = [
       { label: '目前進度', value: '已完成核心互動流程之功能原型' },
     ],
     links: [
+      { label: '海報論文發表證明（圖片）', path: '/documents/research/2026-hakka-humanities-tech/poster-certificate.jpg' },
       { label: '研討會論文（PDF）', path: '/documents/research/2026-hakka-humanities-tech/paper.pdf' },
     ],
   },
