@@ -247,6 +247,7 @@ export const RESEARCH: readonly Research[] = [
     ],
     links: [
       { label: '海報論文發表證明（圖片）', path: '/documents/research/2026-hakka-humanities-tech/poster-certificate.jpg' },
+      { label: '發表海報（PDF）', path: '/documents/research/2026-hakka-humanities-tech/poster.pdf' },
       { label: '研討會論文（PDF）', path: '/documents/research/2026-hakka-humanities-tech/paper.pdf' },
     ],
   },
