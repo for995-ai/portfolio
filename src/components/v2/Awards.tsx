@@ -19,7 +19,7 @@ function GalleryCard({ item, onOpen }: { item: GalleryItem; onOpen: (i: GalleryI
   return (
     <button
       type="button"
-      aria-label={`查看 ${item.title} 圖片`}
+      aria-label={`${item.title} ${item.result}（查看圖片）`}
       onClick={() => onOpen(item)}
       className="v2-card v2-award-card"
     >

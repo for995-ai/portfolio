@@ -50,7 +50,7 @@ function ResearchCardItem({ card }: { card: ResearchEntry }) {
         <span className="v2-research-arrow" aria-hidden>⌄</span>
         <h3 style={{ fontSize: '0.9375rem', fontWeight: 700, lineHeight: 1.5, margin: '14px 24px 14px 0' }}>{card.title}</h3>
         <p style={{ fontSize: '0.8125rem', color: 'var(--v2-text-sec)', lineHeight: 1.65 }}>{card.content}</p>
-        <p style={{ fontFamily: 'var(--font-family-mono)', fontSize: '0.68rem', color: 'var(--v2-text-muted)', marginTop: 10 }}>{card.footer}</p>
+        <p style={{ fontFamily: 'var(--font-family-mono)', fontSize: '0.75rem', color: 'var(--v2-text-muted)', marginTop: 10 }}>{card.footer}</p>
         <span className="v2-research-open-label">展開研究摘要</span>
         <span className="v2-research-close-label">收合研究摘要</span>
       </summary>

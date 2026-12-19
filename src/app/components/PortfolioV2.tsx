@@ -72,7 +72,7 @@ function AboutIntro() {
         、
         <span style={{ color: 'var(--v2-purple)', fontWeight: 600 }}>前端互動開發</span>
         {' '}與{' '}
-        <span style={{ color: 'var(--v2-cyan)', fontWeight: 700 }}>AI 應用</span>
+        <span style={{ color: 'var(--v2-cyan-ink)', fontWeight: 700 }}>AI 應用</span>
         {' '}在互動學習與文化科技領域的設計可能。
       </p>
     </div>
@@ -124,7 +124,7 @@ function AnimatedStat({
       >
         {label}
       </p>
-      <p className="mt-2 font-mono text-v2-text-faint" style={{ fontSize: '0.65rem', letterSpacing: '0.06em' }}>
+      <p className="mt-2 font-mono text-v2-text-muted" style={{ fontSize: '0.75rem', letterSpacing: '0.06em' }}>
         {context}
       </p>
     </div>

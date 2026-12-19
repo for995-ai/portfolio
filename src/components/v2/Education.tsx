@@ -50,7 +50,7 @@ function UniversityCard({ edu }: { edu: (typeof EDUCATION)[0] }) {
           <p
             style={{
               fontFamily: 'var(--font-family-mono)',
-              fontSize: '0.72rem',
+              fontSize: '0.75rem',
               color: 'var(--v2-text-muted)',
               letterSpacing: '0.06em',
               marginTop: '6px',
@@ -70,7 +70,7 @@ function UniversityCard({ edu }: { edu: (typeof EDUCATION)[0] }) {
             color: 'var(--v2-purple)',
             border: '1px solid rgba(116,87,232,0.15)',
             fontFamily: 'var(--font-family-mono)',
-            fontSize: '0.72rem',
+            fontSize: '0.75rem',
             fontWeight: 600,
             letterSpacing: '0.04em',
             whiteSpace: 'nowrap',
@@ -134,7 +134,7 @@ function HighSchoolCard({ edu }: { edu: (typeof EDUCATION)[0] }) {
         <p
           style={{
             fontFamily: 'var(--font-family-mono)',
-            fontSize: '0.72rem',
+            fontSize: '0.75rem',
             color: 'var(--v2-text-muted)',
             letterSpacing: '0.06em',
             marginTop: '6px',

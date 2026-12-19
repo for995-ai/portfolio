@@ -151,7 +151,7 @@ function AccordionEntry({
             {/* Sub-heading + full description */}
             {detail && (
               <>
-                <h4 className="v2-exp-subheading">{detail.heading}</h4>
+                <h3 className="v2-exp-subheading">{detail.heading}</h3>
                 <p className="v2-exp-lead">{detail.body}</p>
               </>
             )}

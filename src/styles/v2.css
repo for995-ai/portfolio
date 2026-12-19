@@ -23,13 +23,14 @@
   --v2-border-light: rgba(230, 226, 237, 0.60);
 
   /* Brand purple */
-  --v2-purple:       #7457E8;
+  --v2-purple:       #6E50E7;
   --v2-purple-lt:    #8B6EF0;
   --v2-purple-dim:   rgba(116, 87, 232, 0.10);
   --v2-purple-glow:  rgba(116, 87, 232, 0.22);
 
   /* Cyan accent */
   --v2-cyan:         #54C7D9;
+  --v2-cyan-ink:     #1F7B8A;
   --v2-cyan-dim:     rgba(84, 199, 217, 0.12);
 
   /* Warm accent — featured / award (used sparingly) */
@@ -39,7 +40,7 @@
   /* Text hierarchy */
   --v2-text:         #171525;
   --v2-text-sec:     #666273;
-  --v2-text-muted:   #9590A8;
+  --v2-text-muted:   #6D6784;
   --v2-text-faint:   #C4BFDA;
 
   /* Typography scale */
@@ -340,14 +341,14 @@
   align-items: center;
   padding: 3px 10px;
   border-radius: var(--radius-bubble);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.03em;
   line-height: 1.6;
   user-select: none;
 }
 
-.v2-source-chip--project   { background: rgba(244, 125, 168, 0.12); color: #C24B77; }
+.v2-source-chip--project   { background: rgba(244, 125, 168, 0.12); color: #BC406D; }
 .v2-source-chip--competition { background: rgba(216, 157, 59, 0.12); color: #9A6110; }
 .v2-source-chip--course    { background: rgba(84, 199, 217, 0.12);  color: #0C7A8C; }
 .v2-source-chip--self      { background: rgba(116, 87, 232, 0.10);  color: var(--v2-purple); }
@@ -381,8 +382,8 @@
    ============================================================ */
 
 .v2-burger {
-  width: 38px;
-  height: 38px;
+  width: 44px;
+  height: 44px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -560,9 +561,9 @@
   border-radius: var(--radius-sm);
   background: var(--v2-purple-dim);
   border: 1px solid rgba(116, 87, 232, 0.25);
-  color: var(--v2-purple-lt);
+  color: var(--v2-purple);
   font-family: var(--font-family-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   line-height: 1.5;
   letter-spacing: 0.02em;
 }
@@ -637,7 +638,7 @@
 
 .v2-project-date {
   font-family: var(--font-family-mono);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   letter-spacing: 0.06em;
   color: var(--v2-text-muted);
   white-space: nowrap;
@@ -654,7 +655,7 @@
 
 .v2-project-role {
   font-family: var(--font-family-mono);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   line-height: 1.6;
   letter-spacing: 0.03em;
   color: var(--v2-text-muted);
@@ -693,7 +694,7 @@
 .v2-project-highlights li > span {
   flex-shrink: 0;
   color: var(--v2-purple-lt);
-  font-size: 0.62rem;
+  font-size: 0.75rem;
 }
 
 /* Pinned to the card bottom so buttons align across a row regardless of how
@@ -808,7 +809,7 @@
   align-items: center;
   padding: 2px 10px;
   border-radius: 999px;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   background: var(--v2-purple-dim);
   color: var(--v2-purple);
@@ -851,7 +852,7 @@
 .v2-pixel-mark {
   display: inline-block;
   font-family: var(--font-family-pixel);
-  font-size: 0.55rem;
+  font-size: 0.75rem;
   color: var(--v2-purple-lt);
   line-height: 1;
   letter-spacing: 0;
@@ -1072,8 +1073,8 @@
   width: var(--cell);
   flex-shrink: 0;
   font-family: var(--font-family-mono);
-  font-size: 0.56rem;
-  color: var(--v2-text-faint);
+  font-size: 0.75rem;
+  color: var(--v2-text-muted);
   white-space: nowrap;
 }
 
@@ -1111,7 +1112,7 @@
 }
 .v2-gh-stat-label {
   font-family: var(--font-family-mono);
-  font-size: 0.6rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.13em;
   text-transform: uppercase;
@@ -1267,7 +1268,7 @@
 .v2-exp-date {
   grid-column: 1;
   font-family: var(--font-family-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.1em;
   color: var(--v2-text-muted);
@@ -1434,7 +1435,7 @@
 .v2-exp-bullets li > span {
   flex-shrink: 0;
   color: var(--v2-purple-lt);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
 }
 
 .v2-exp-skills {
@@ -1569,7 +1570,7 @@
   margin-bottom: 3px;
   color: var(--v2-text-muted);
   font-family: var(--font-family-mono);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.04em;
 }
@@ -1591,8 +1592,8 @@
 
 .v2-gh-profile-copy > p:last-child {
   margin-top: 5px;
-  color: var(--v2-text-faint);
-  font-size: 0.68rem;
+  color: var(--v2-text-muted);
+  font-size: 0.75rem;
 }
 
 .v2-gh-profile-link {
@@ -1631,8 +1632,8 @@
 
 .v2-gh-metric-hint {
   margin-top: 4px;
-  color: var(--v2-text-faint);
-  font-size: 0.65rem;
+  color: var(--v2-text-muted);
+  font-size: 0.75rem;
 }
 
 .v2-gh-language-panel {
@@ -1656,7 +1657,7 @@
 .v2-gh-streak-heading p {
   margin-top: 5px;
   color: var(--v2-text-muted);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
 }
 
 .v2-gh-language-list {
@@ -1679,7 +1680,7 @@
   overflow: hidden;
   color: var(--v2-text-sec);
   font-family: var(--font-family-mono);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 650;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -1702,7 +1703,7 @@
 .v2-gh-language-percent {
   color: var(--v2-text-muted);
   font-family: var(--font-family-mono);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   text-align: right;
 }
 

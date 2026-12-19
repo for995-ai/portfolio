@@ -61,6 +61,8 @@ function FooterItem({ item }: { item: Col['items'][number] }) {
     color: LINK_IDLE,
     fontFamily: 'var(--font-family-v2-display)',
     lineHeight: 1.6,
+    display: 'inline-block',
+    padding: '4px 0',
   };
 
   if (!item.href) {
@@ -148,17 +150,17 @@ export function Footer() {
               <p
                 style={{
                   fontFamily: 'var(--font-family-mono)',
-                  fontSize: '0.65rem',
+                  fontSize: '0.75rem',
                   fontWeight: 700,
                   letterSpacing: '0.18em',
-                  color: 'rgba(255,255,255,0.35)',
+                  color: 'rgba(255,255,255,0.62)',
                   textTransform: 'uppercase',
                   marginBottom: '12px',
                 }}
               >
                 {col.heading}
               </p>
-              <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '8px' }}>
+              <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0px' }}>
                 {col.items.map(item => (
                   <li key={item.label}>
                     <FooterItem item={item} />
@@ -174,8 +176,8 @@ export function Footer() {
           <p
             style={{
               fontFamily: 'var(--font-family-mono)',
-              fontSize: '0.72rem',
-              color: 'rgba(255,255,255,0.28)',
+              fontSize: '0.75rem',
+              color: 'rgba(255,255,255,0.6)',
               letterSpacing: '0.06em',
             }}
           >
@@ -186,8 +188,8 @@ export function Footer() {
             onClick={scrollToTop}
             style={{
               fontFamily: 'var(--font-family-mono)',
-              fontSize: '0.72rem',
-              color: 'rgba(255,255,255,0.28)',
+              fontSize: '0.75rem',
+              color: 'rgba(255,255,255,0.6)',
               background: 'none',
               border: 'none',
               cursor: 'pointer',
@@ -195,8 +197,8 @@ export function Footer() {
               transition: 'color 150ms ease',
               padding: 0,
             }}
-            onMouseEnter={e => { e.currentTarget.style.color = 'rgba(255,255,255,0.60)'; }}
-            onMouseLeave={e => { e.currentTarget.style.color = 'rgba(255,255,255,0.28)'; }}
+            onMouseEnter={e => { e.currentTarget.style.color = 'rgba(255,255,255,0.92)'; }}
+            onMouseLeave={e => { e.currentTarget.style.color = 'rgba(255,255,255,0.6)'; }}
           >
             ↑ 回到頂部
           </button>

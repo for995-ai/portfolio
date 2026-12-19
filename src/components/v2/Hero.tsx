@@ -87,7 +87,7 @@ export function Hero() {
               background: 'var(--v2-lavender)',
               padding: '4px 24px 9px',
               borderRadius: '12px',
-              borderLeft: '5px solid var(--v2-purple)',
+              border: '1px solid rgba(110, 80, 231, 0.24)',
               marginBottom: '12px',
             }}
           >

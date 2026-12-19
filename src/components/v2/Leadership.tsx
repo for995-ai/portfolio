@@ -222,7 +222,7 @@ function EvidenceCard({
         <p
           style={{
             fontFamily: 'var(--font-family-mono)',
-            fontSize: '0.7rem',
+            fontSize: '0.75rem',
             color: 'var(--v2-text-muted)',
             letterSpacing: '0.04em',
             marginTop: '2px',

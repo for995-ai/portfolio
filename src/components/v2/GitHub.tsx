@@ -78,7 +78,7 @@ function CardLabel({ children }: { children: React.ReactNode }) {
     <p
       style={{
         fontFamily: 'var(--font-family-mono)',
-        fontSize: '0.65rem',
+        fontSize: '0.75rem',
         fontWeight: 700,
         letterSpacing: '0.18em',
         textTransform: 'uppercase',
@@ -240,8 +240,8 @@ function LanguageCard({ languages }: { languages: GitHubLanguageStat[] }) {
 
       <p
         style={{
-          fontSize: '0.68rem',
-          color: 'var(--v2-text-faint)',
+          fontSize: '0.75rem',
+          color: 'var(--v2-text-muted)',
           marginTop: '14px',
         }}
       >
@@ -273,9 +273,14 @@ function Calendar({ weeks }: { weeks: GitHubContributionWeek[] }) {
     const prev = prevFirst ? new Date(prevFirst.date).getMonth() : -1;
     return m !== prev ? MONTHS[m] : '';
   });
+  // Drop a label that would sit within 3 weeks of the next one, so short
+  // partial months at the edge never collide with their neighbour.
+  labels.forEach((l, i) => {
+    if (l && labels.slice(i + 1, i + 4).some(Boolean)) labels[i] = '';
+  });
 
   return (
-    <div className="v2-heatmap-scroll">
+    <div className="v2-heatmap-scroll" tabIndex={0} role="region" aria-label="GitHub 貢獻活動紀錄">
       <div className="v2-heatmap">
         <div className="v2-heatmap-months">
           {labels.map((l, i) => <span key={i}>{l}</span>)}
@@ -431,7 +436,7 @@ function RepoCard({ repo }: { repo: GitHubRepository }) {
           marginTop: 'auto',
           color: 'var(--v2-text-muted)',
           fontFamily: 'var(--font-family-mono)',
-          fontSize: '0.72rem',
+          fontSize: '0.75rem',
         }}
       >
         {repo.language && (
@@ -458,8 +463,8 @@ function RepoCard({ repo }: { repo: GitHubRepository }) {
       <p
         style={{
           fontFamily: 'var(--font-family-mono)',
-          fontSize: '0.68rem',
-          color: 'var(--v2-text-faint)',
+          fontSize: '0.75rem',
+          color: 'var(--v2-text-muted)',
           marginTop: '8px',
           letterSpacing: '0.03em',
         }}
@@ -547,7 +552,7 @@ function SubHeading({ label }: { label: string }) {
     <p
       style={{
         fontFamily: 'var(--font-family-mono)',
-        fontSize: '0.68rem',
+        fontSize: '0.75rem',
         fontWeight: 700,
         letterSpacing: '0.18em',
         color: 'var(--v2-text-muted)',

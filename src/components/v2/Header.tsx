@@ -71,11 +71,11 @@ export function Header() {
           {/* Logo */}
           <a
             href="#hero"
-            aria-label="回到頂部"
+            aria-label="SMW 回到頂部"
             onClick={e => { e.preventDefault(); scrollToSection('hero'); }}
             style={{
               fontFamily: 'var(--font-family-mono)',
-              fontSize: '0.72rem',
+              fontSize: '0.75rem',
               fontWeight: 700,
               letterSpacing: '0.18em',
               color: 'var(--v2-purple)',
